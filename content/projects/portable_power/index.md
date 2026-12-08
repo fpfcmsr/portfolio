@@ -24,7 +24,7 @@ The architecture is a vertical-axis paddle wheel mounted ahead of two PVC pontoo
 
 The key decision was a vertical-axis paddle wheel rather than an enclosed turbine: it is far simpler to fabricate, tolerates debris and variable flow, and needs no penstock — acceptable trade-offs for a portable demonstrator. A commodity DC motor was chosen as the generator to keep cost and characterization low.
 
-![Water-wheel generator](init_pic_frame.png)
+![Water-wheel generator](images/init_pic_frame.png)
 CAD model (top left) alongside the built prototype on water and two frame iterations.
 
 **Bill of Materials**
@@ -41,25 +41,25 @@ CAD model (top left) alongside the built prototype on water and two frame iterat
 | Drive | Sprockets + chain | 80T / 60T / 10T | set |
 | Hardware | Adapters, nuts, bolts | — | assorted |
 
-![Bill of Materials](BOM.png)
+![Bill of Materials](images/BOM.png)
 
 ## Results
 
 A flow simulation showed the current accelerating around the hull, reaching roughly 2 m/s, with the flow channeled through the wheel zone. 
 
-![Velocity streamlines](free-surface-velocity.png)
+![Velocity streamlines](images/free-surface-velocity.png)
 
 Velocity below the surface is analyzed as well:
 
-![Velocity below surface](below-surface-velocity.png)
+![Velocity below surface](images/below-surface-velocity.png)
 
 And additional half planes to get a comprehensive view of the properties along the flow: 
 
-![ANSYS Pressure Half-cut](mid-pressure.png)
-![ANSYS Velocity Half-cut](mid-velocity.png)
-![ANSYS Pressure Concentration](wheel-pressure.png)
+![ANSYS Pressure Half-cut](images/mid-pressure.png)
+![ANSYS Velocity Half-cut](images/mid-velocity.png)
+![ANSYS Pressure Concentration](images/wheel-pressure.png)
 
 
 A static structural analysis of the wheel-frame assembly confirmed the design is over-built for the expected loads: peak von Mises stress reached 1.03 MPa against a 45 MPa yield strength for 6061 aluminum, a factor of safety near 44. 
 
-![FEA of Frame](fea_max.png)
+![FEA of Frame](images/fea_max.png)

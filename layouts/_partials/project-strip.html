@@ -1,5 +1,6 @@
 {{- /* Up to three fixed-size tiles from a project's page bundle, set by its
-       homeImages front matter. Each entry is a filename, or { src, anchor }
+       homeImages front matter. Each entry is a filename in the bundle's
+       images/ folder (or next to index.md), or { src, anchor }
        to steer the crop. Used on the home page and the /projects/ list.
        Args: page; link (bool) wraps the strip in a link to the page. */ -}}
 {{- $page := .page }}
@@ -16,7 +17,7 @@
     {{- $src = .src }}
     {{- $anchor = .anchor | default "Center" }}
     {{- end }}
-    {{- with $page.Resources.Get $src }}
+    {{- with or ($page.Resources.Get (path.Join "images" $src)) ($page.Resources.Get $src) }}
     {{- $img := . }}
     {{- if in (slice "jpeg" "png" "webp") .MediaType.SubType }}
     {{- $img = .Fill (printf "470x240 %s webp" $anchor) }}

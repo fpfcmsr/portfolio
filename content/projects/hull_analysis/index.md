@@ -25,22 +25,22 @@ The initial CAD design outlines the following hull dimensions:
 - Width: 3–4 feet 
 - Height: 3 feet 
 
-![Solidworks CAD model](solidworks_model.png)
+![Solidworks CAD model](images/solidworks_model.png)
 
 Import Solidwords CAD Model to ANSYS Discover for preprocessing. 
 
-![Prepare the fluid domain](ansys_import_1.png)
+![Prepare the fluid domain](images/ansys_import_1.png)
 
 Prepare the fluid domain 
 
-![Fluid Domain Side View](ansys_fluid_domain.png)
+![Fluid Domain Side View](images/ansys_fluid_domain.png)
 
 The mesh was then refined around the hull to ensure simulation accuracy. 
 
-![Mesh refinement around the hull](mesh_refinement.png)
+![Mesh refinement around the hull](images/mesh_refinement.png)
 
 ## Results
 
 Hull drag force (N) increase exponentially with an equation of best fit of $239 * 1.106^{x}$
 
-![Hull Drag Force Results](results.png)
+![Hull Drag Force Results](images/results.png)
