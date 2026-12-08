@@ -1,6 +1,6 @@
 ---
 title: "ANSYS Drag Force Analysis"
-date: 2026-11-04
+date: 2025-01-02
 draft: false
 summary: "Carnegie Mellon Solar Racing Hull Drag Analysis"
 homeImages:

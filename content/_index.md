@@ -1,6 +1,5 @@
 ---
 title: "Francesco Fortunelli"
-date: 2026-11-04
 ---
 
 ## About Me

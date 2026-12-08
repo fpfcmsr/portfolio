@@ -1,6 +1,6 @@
 ---
-title: "Flow-Driven Propeller Design"
-date: 2026-11-04
+title: "Flow-Driven Turbine Design"
+date: 2025-12-12
 draft: false
 summary: "2D transient dynamic-mesh CFD study comparing propeller geometries"
 homeImages:
