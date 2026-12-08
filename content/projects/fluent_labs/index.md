@@ -3,6 +3,10 @@ title: "ANSYS Fluent Lab Work"
 date: 2026-11-09
 draft: false
 summary: "ANSYS Fluent CFD: laminar, turbulent, and compressible flow, heat transfer"
+homeImages:
+  - lab7_temperature_contour.png
+  - lab4_velocity.png
+  - lab9_velocity_profiles.png
 tags: ["ANSYS Fluent", "CFD", "Heat Transfer", "Turbulence Modeling", "FEA"]
 ---
 

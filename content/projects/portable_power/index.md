@@ -3,6 +3,10 @@ title: "Portable Hydroelectric Power"
 date: 2026-11-04
 draft: false
 summary: "Floating water-wheel generator, validated with FEA and CFD."
+homeImages:
+  - BOM.png
+  - wheel-pressure.png
+  - mid-velocity.png
 tags: ["Hydroelectric", "ANSYS", "SolidWorks"]
 ---
 

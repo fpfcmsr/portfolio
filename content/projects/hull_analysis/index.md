@@ -3,6 +3,10 @@ title: "ANSYS Drag Force Analysis"
 date: 2026-11-04
 draft: false
 summary: "Carnegie Mellon Solar Racing Hull Drag Analysis"
+homeImages:
+  - solidworks_model.png
+  - ansys_fluid_domain.png
+  - results.png
 tags: ["CFD", "ANSYS", "PyFluent"]
 ---
 

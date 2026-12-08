@@ -3,6 +3,10 @@ title: "FEMAP Lab Work"
 date: 2026-11-04
 draft: false
 summary: "A portfolio of FEMAP/Nastran FEA, spanning static and dynamic analyses, joint modeling."
+homeImages:
+  - image17.png
+  - image19.png
+  - image21.png
 tags: ["FEMAP", "Nastran", "Finite Elements"]
 ---
 

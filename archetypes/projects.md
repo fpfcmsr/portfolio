@@ -5,6 +5,10 @@ draft = true
 summary = ''
 tags = []
 
+# Up to three images for the strip under this project on the home page,
+# from this folder. Use { src = 'x.png', anchor = 'TopLeft' } to steer the crop.
+# homeImages = ['a.png', 'b.png', 'c.png']
+
 # Uncomment to show an image at the top of the project page and in the list.
 # Put the file next to this index.md (page bundle), e.g. cover.jpg.
 # [cover]

@@ -3,6 +3,10 @@ title: "Flow-Driven Propeller Design"
 date: 2026-11-04
 draft: false
 summary: "2D transient dynamic-mesh CFD study comparing propeller geometries"
+homeImages:
+  - pressure_contours.png
+  - velocity_contours.png
+  - results_graph.png
 tags: ["ANSYS Fluent", "CFD", "Dynamic Mesh"]
 ---
 

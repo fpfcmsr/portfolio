@@ -3,6 +3,10 @@ title: "Multi-DOF FEMAP Robot Analysis"
 date: 2026-11-04
 draft: false
 summary: "Stress Analysis of a Humanoid Robot System in FEMAP"
+homeImages:
+  - torso_subsystem.png
+  - arm_subsystem.png
+  - leg_subsystem.png
 tags: ["FEMAP", "Simulation"]
 ---
 

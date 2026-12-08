@@ -1,0 +1,34 @@
+{{- /* Up to three fixed-size tiles from a project's page bundle, set by its
+       homeImages front matter. Each entry is a filename, or { src, anchor }
+       to steer the crop. Used on the home page and the /projects/ list.
+       Args: page; link (bool) wraps the strip in a link to the page. */ -}}
+{{- $page := .page }}
+{{- with $page.Params.homeImages }}
+{{- if $.link }}
+<a class="project-strip" href="{{ $page.RelPermalink }}" tabindex="-1" aria-hidden="true">
+{{- else }}
+<div class="project-strip" aria-hidden="true">
+{{- end }}
+    {{- range first 3 . }}
+    {{- $src := . }}
+    {{- $anchor := "Center" }}
+    {{- if reflect.IsMap . }}
+    {{- $src = .src }}
+    {{- $anchor = .anchor | default "Center" }}
+    {{- end }}
+    {{- with $page.Resources.Get $src }}
+    {{- $img := . }}
+    {{- if in (slice "jpeg" "png" "webp") .MediaType.SubType }}
+    {{- $img = .Fill (printf "470x240 %s webp" $anchor) }}
+    {{- end }}
+    <img src="{{ $img.RelPermalink }}" alt="" loading="lazy" decoding="async">
+    {{- else }}
+    {{- errorf "homeImages: %q not found next to %s" $src $page.File.Path }}
+    {{- end }}
+    {{- end }}
+{{- if $.link }}
+</a>
+{{- else }}
+</div>
+{{- end }}
+{{- end }}

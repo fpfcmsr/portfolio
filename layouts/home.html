@@ -36,6 +36,7 @@
                 {{- with .Summary }}
                 <span class="home-project-summary">{{ . | plainify | htmlUnescape }}</span>
                 {{- end }}
+                {{- partial "project-strip.html" (dict "page" . "link" true) }}
             </li>
             {{- end }}
         </ul>
