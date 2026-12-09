@@ -10,19 +10,17 @@ homeImages:
 tags: ["ANSYS Fluent", "CFD", "Dynamic Mesh"]
 ---
 
-## Overview
-
-This project uses ANSYS Fluent to simulate the transient, rotating flow around alternative propeller vane designs in 2D. It gives designers a way to compare geometry options for flow-energy capture without building physical prototypes. A mesh convergence study (small, medium, large) selected a medium grid as the accuracy-to-speed trade-off, and the results identified curved vanes as far more efficient than straight legs.
-
 ## Problem
 
-There was no quantitative basis for choosing a propeller geometry, and intuition was misleading — a naive estimate assumed three vanes would add ~50% power over two, when the simulation showed roughly a doubling, alongside a surprisingly inefficient straight-leg design. Without a flow model, these non-linear effects and efficiency trade-offs would only surface after prototyping.
+This project uses ANSYS Fluent to simulate the transient, rotating flow around alternative propeller vane designs in 2D. 
 
 ## Approach
 
+A mesh convergence study (small, medium, large) is first performed to ensure mesh-independent results. 
+
 ![Mesh refinement](images/mesh_refinement_analysis.png)
 
-As can be seen by the comparisons, the large (.12m outer, .03m inner) mesh is a bit more inaccurate. However, both the small and medium meshes converge to the same values. Thus, the medium mesh was chosen to balance calculation velocity and accuracy. 
+As can be seen by the comparisons, the small and medium meshes converge to the same values. Thus, the medium mesh was chosen to balance calculation velocity and accuracy. 
 
 **Streamlines and Property Contours**
 

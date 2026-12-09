@@ -5,7 +5,7 @@ draft: false
 summary: "Carnegie Mellon Solar Racing Hull Drag Analysis"
 homeImages:
   - solidworks_model.png
-  - ansys_fluid_domain.png
+  - mesh_refinement.png
   - results.png
 tags: ["CFD", "ANSYS", "PyFluent"]
 ---
