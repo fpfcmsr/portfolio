@@ -1,6 +1,6 @@
 ---
 title: "Portable Hydroelectric Power"
-date: 2025-05-02
+date: 2026-07-02
 draft: false
 summary: "Floating water-wheel generator, validated with FEA and CFD."
 homeImages:
