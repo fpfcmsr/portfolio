@@ -1,6 +1,7 @@
 ---
 title: "Pipe Heat Transfer under Oscillation"
 date: 2026-12-12
+weight: 1
 draft: false
 summary: "Reproducing 'Numerical study of mixed and free convection heat transfer under ocean conditions' (Ding et al., 2023) with 3D transient ANSYS Fluent simulations of a rolling heated pipe."
 homeImages:

@@ -1,6 +1,7 @@
 ---
 title: "Multi-DOF FEMAP Robot Analysis"
 date: 2025-12-11
+weight: 3
 draft: false
 summary: "Stress Analysis of a Humanoid Robot System in FEMAP"
 homeImages:

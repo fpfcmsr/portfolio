@@ -1,6 +1,7 @@
 ---
 title: "FEMAP Lab Work"
 date: 2025-12-01
+weight: 8
 draft: false
 summary: "A portfolio of FEMAP/Nastran FEA, spanning static and dynamic analyses, joint modeling."
 homeImages:

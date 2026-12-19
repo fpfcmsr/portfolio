@@ -1,6 +1,7 @@
 ---
 title: "Example Project"
 date: 2026-11-04
+weight: 100
 draft: true
 summary: "One sentence on what it does and the result."
 tags: ["example"]

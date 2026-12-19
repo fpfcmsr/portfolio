@@ -1,6 +1,7 @@
 ---
 title: "Flow-Driven Turbine Design"
 date: 2025-12-12
+weight: 4
 draft: false
 summary: "2D transient dynamic-mesh CFD study comparing propeller geometries"
 homeImages:

@@ -1,6 +1,7 @@
 ---
 title: "Torsion of a Hexagonal Shaft"
 date: 2026-05-12
+weight: 7
 draft: false
 summary: "Custom finite-difference solver for Prandtl's stress function verifies hexagonal-shaft torsion constants"
 homeImages:

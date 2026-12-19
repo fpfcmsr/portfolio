@@ -1,6 +1,7 @@
 ---
 title: "ANSYS Fluent Lab Work"
 date: 2025-12-02
+weight: 5
 draft: false
 summary: "ANSYS Fluent CFD: laminar, turbulent, and compressible flow, heat transfer"
 homeImages:
